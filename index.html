@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Netflix Data Analysis</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h1>Netflix Data Analysis</h1>
+            <p>Exploring Netflix content across countries, genres, types and years</p>
+        </div>
+    </header>
+
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="#" class="nav-link" onclick="showSection('overview')">
+                Overview
+            </a>
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+                    Country ▾
+                </button>
+
+                <div class="dropdown-content">
+
+                    <a href="#" onclick="showSection('country')">
+                        Country Analysis
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+                    Genre ▾
+                </button>
+
+                <div class="dropdown-content">
+
+                    <a href="#" onclick="showSection('genre')">
+                        Genre Analysis
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+                    Type ▾
+                </button>
+
+                <div class="dropdown-content">
+
+                    <a href="#" onclick="showSection('type')">
+                        Movie vs TV Show
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="dropdown">
+
+                <button class="dropdown-button">
+                    Years ▾
+                </button>
+
+                <div class="dropdown-content">
+
+                    <a href="#" onclick="showSection('years')">
+                        Release Years
+                    </a>
+
+                    <a href="#" onclick="showSection('growth')">
+                        Content Growth
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main class="main-content">
+
+
+        <section id="overview" class="analysis-section">
+
+            <h2>Netflix Dataset</h2>
+
+            <p>
+                Exploratory data analysis of Netflix content.
+            </p>
+
+        </section>
+
+
+        <section id="country" class="analysis-section">
+
+            <h2>Country Analysis</h2>
+
+            <img
+                src="charts/country.png"
+                alt="Netflix country analysis"
+            >
+
+        </section>
+
+
+        <section id="genre" class="analysis-section">
+
+            <h2>Genre Analysis</h2>
+
+            <img
+                src="charts/genres.png"
+                alt="Netflix genre analysis"
+            >
+
+        </section>
+
+
+        <section id="type" class="analysis-section">
+
+            <h2>Content Type</h2>
+
+            <img
+                src="charts/type.png"
+                alt="Netflix movie and TV show analysis"
+            >
+
+        </section>
+
+
+        <section id="years" class="analysis-section">
+
+            <h2>Release Years</h2>
+
+            <img
+                src="charts/years.png"
+                alt="Netflix release year analysis"
+            >
+
+        </section>
+
+
+        <section id="growth" class="analysis-section">
+
+            <h2>Content Growth Over Years</h2>
+
+            <img
+                src="charts/growth.png"
+                alt="Netflix content growth over years"
+            >
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <p>Netflix Data Analysis</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
